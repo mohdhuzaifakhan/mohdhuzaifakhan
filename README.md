@@ -6,7 +6,7 @@
 
 Software Engineer with 2+ years building AI-powered platforms and full-stack systems.  
 I specialize in bridging traditional engineering with modern AI — from fine-tuned LLMs to multi-agent automation pipelines.  
-M.Tech in Artificial Intelligence · Jamia Millia Islamia University, Delhi, and did B.tech in Computer Science from Aligarh Muslim University, Aligarh · Worked for [@Sofyrus](https://github.com/Sofyrus) Technologies.
+M.Tech in Artificial Intelligence from Jamia Millia Islamia University, Delhi, and did B.tech in Computer Science from Aligarh Muslim University, Aligarh · Worked for [@Sofyrus](https://github.com/Sofyrus) Technologies.
 
 Delhi, India  |  mohdhuzaifa8126195456@gmail.com  |  Open to opportunities
 
