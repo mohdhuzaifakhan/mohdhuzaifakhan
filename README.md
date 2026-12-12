@@ -1,6 +1,6 @@
 # Mohd Huzaifa Khan
 
-**Software Engineer · Full-Stack (MERN) · AI/ML · Generative AI · Agentic Systems**
+**AI Engineer**
 
 ---
 
